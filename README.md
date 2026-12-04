@@ -115,7 +115,7 @@ Adresu pošlete komukoli. Nikdo nepotřebuje účet ani aplikaci. Na mobilu si j
 
 ## Jak to pak funguje
 
-- Data se aktualizují **sama**: o víkendech každých 15 minut (cca 6 až 21 h), ve všední dny každé 3 hodiny.
+- Data se aktualizují **sama**: ve dny, kdy hráčka hraje turnaj (včetně páteční kvalifikace ABV), každých 15 minut (cca 6 až 21 h), jinak každé 3 hodiny.
 - Tlačítko **Obnovit** na stránce jen načte nejnovější už stažená data. Stránka se navíc sama kontroluje každých 5 minut.
 - Potřebujete aktualizaci hned? **Actions**, vlevo **Aktualizace dat**, vpravo **Run workflow** a znovu **Run workflow**. Za 1 až 2 minuty je hotovo.
 
