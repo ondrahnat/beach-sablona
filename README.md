@@ -8,7 +8,7 @@ Webová stránka, která sama sleduje turnaje vaší dcery (nebo více hráček)
 - vzájemné zápasy proti konkrétní soupeřce nebo dvojici,
 - čeština i angličtina, funguje i na mobilu.
 
-Data se berou z **volejbalpraha.cz** (Pražská beachliga a Letní beachliga) a z **cvf.cz** (ABV celostátní a MČR, kategorie U14 až U20 ženy). Oblastní turnaje ABV se nesledují.
+Data se berou z **volejbalpraha.cz** (Pražská beachliga a Letní beachliga) a z **cvf.cz** (ABV celostátní a MČR, kategorie U14 až U20 ženy, na přání i ženy). Oblastní turnaje ABV se nesledují.
 
 **Nic se neplatí.** Stránka běží zdarma na GitHubu. Potřebujete jen e-mail, počítač s prohlížečem a asi 15 minut.
 
@@ -131,6 +131,10 @@ Otevřete soubor `extra-links.txt`, tužkou ho upravte a na nový řádek vložt
 **Hráčka už nehraje některou kategorii ABV a nechci ji vidět v žebříčku.**
 Do řádku hráčky přidejte `"abvExclude": ["ZKY"]`. Kódy: `ZKY` = U16, `KKY` = U18, `JKY` = U20, `Z` = ženy. Příklad:
 `{ "name": "Anna Nováková", "nick": "Anička", "photo": "", "abvExclude": ["ZKY"] }`
+
+**Hráčka hraje i turnaje žen (ABV Ženy).**
+Do řádku hráčky přidejte `"seniors": true`. Pak se hledají i celostátní turnaje ČVS v kategorii Ženy (a U21 až U23, kdyby je svaz vypsal). Pražská beachliga má jen mládežnické kategorie. Příklad:
+`{ "name": "Eva Nováková", "nick": "Evča", "photo": "", "seniors": true }`
 
 **Chci znovu dohledat celou historii.**
 **Actions**, **Aktualizace dat**, **Run workflow**, zaškrtněte **Dohledat i celou historii turnajů** a spusťte.
